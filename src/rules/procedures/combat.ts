@@ -1,6 +1,7 @@
 import {G, ROLES} from "../globals.js"
 import type {PlaneInstance} from "../types"
-import {isEmpty, rollDie} from "@rzymek/rally-the-troops-module/rules"
+import {rollDie} from "@rzymek/rally-the-troops-module/rules"
+import {isEmpty} from "../isEmpty"
 import {describeShot, resolveShot} from "../game/combat.js"
 import {next_plane, select_plane} from "./select_plane.js"
 import {selectedPlaneOfTheActiveSide} from "./selectedPlaneOfTheActiveSide"

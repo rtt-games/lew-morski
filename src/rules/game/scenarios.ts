@@ -1,10 +1,10 @@
 import {data, PlaneData} from "./data.js"
-import {hexesAround as hexesAroundOn, hexId} from "@rzymek/rally-the-troops-module/rules"
+import {hexesAround as hexesAroundOn, hexId} from "./hexMath"
 import {isOnBoard} from "./hex.js"
 
 const {Hur, HurL, Spit, SpitL, ME109, ME109L, ME110, ME110L, HE111, JU88} = data.planes
 
-// DIR_OFFSETS indexes, see hex.ts
+// DIR_OFFSETS indexes, see hexMath.ts
 const N = 0, NE = 1, SE = 2, S = 3, SW = 4, NW = 5
 
 // 9.3: starting hexes around a center.

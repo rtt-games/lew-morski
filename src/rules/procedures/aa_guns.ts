@@ -4,7 +4,8 @@ import {aaHitFrom, canPlaceGun, GUN_DESTROYED_FROM} from "../game/aa";
 import {ALTITUDE_NAMES, altitudeOf} from "../game/altitude";
 import {applyHit} from "../game/combat";
 import {boardHexes} from "../game/scenarios";
-import {hexDistance, rollDie} from "@rzymek/rally-the-troops-module/rules";
+import {hexDistance} from "../game/hexMath";
+import {rollDie} from "@rzymek/rally-the-troops-module/rules";
 import {planeRef, hexRef} from "../game/refs"
 
 function gunsLeftToPlace(): number {

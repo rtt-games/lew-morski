@@ -1,5 +1,6 @@
 import type {PlaneInstance, Board} from "../types.js"
-import {hexStep, rollDie} from "@rzymek/rally-the-troops-module/rules"
+import {rollDie} from "@rzymek/rally-the-troops-module/rules"
+import {hexStep} from "./hexMath"
 import {altitudeOf, planeStats} from "./altitude.js"
 import {cloudPenalty, isInCloud} from "./clouds.js"
 import {sunPenalty} from "./sun.js"

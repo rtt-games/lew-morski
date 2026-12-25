@@ -1,9 +1,11 @@
 import {ViewPlaneInstance} from "../shared/view";
 import {getHexCenterInSVGCoords} from "./svg/getHexCenterInSVGCoords";
 import {planePlaceholder} from "./refs/planePlaceholder";
-import {NS_XLINK, svgNS} from "@rzymek/rally-the-troops-module/client";
+import {svgNS} from "@rzymek/rally-the-troops-module/client";
 import jammedSvg from "./markers/jammed.svg?raw";
-import {createSvgMarkerAt} from "@rzymek/rally-the-troops-module/client";
+import {createSvgMarkerAt} from "./svg/createSvgMarkerAt";
+
+const NS_XLINK = 'http://www.w3.org/1999/xlink'
 
 // Counter artwork size; the overlays below are drawn in its pixels.
 const ART_SIZE = 80

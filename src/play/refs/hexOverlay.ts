@@ -1,3 +1,3 @@
-import {createLayer} from "@rzymek/rally-the-troops-module/client";
+import {createLayer} from "../svg/createLayer";
 
 export const hexOverlay = createLayer()

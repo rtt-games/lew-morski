@@ -1,4 +1,3 @@
-import {nextActiveRole} from "@rzymek/rally-the-troops-module/rules";
 import {G, ROLES} from "../globals";
 
 export function changeSide() {
@@ -6,5 +5,5 @@ export function changeSide() {
 }
 
 export function otherSide(active: number) {
-  return nextActiveRole(active, ROLES.length)
+  return (active + 1) % ROLES.length
 }
